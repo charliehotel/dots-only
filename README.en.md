@@ -6,14 +6,18 @@
 
 # Dots Only
 
-**A lightweight Mac app for talking to your Dot and sharing context from the app you're using.**
+**A lightweight Mac app for chatting with your existing ChatGPT Dot and bringing text from open apps into your questions without copy-pasting.**
+
+Starting in 0.1.1, you can also **ask your Dot to delegate work to subagents**. Let your Dot answer as usual, let it choose a model when you ask it to delegate, or pick the model and reasoning effort yourself.
 
 **[Download](https://github.com/charliehotel/dots-only/releases)** · macOS 14+
 
-## 20-second demo
+## 43-second demo: 0.1.1 preview
+
+This video shows the upcoming 0.1.1. The current public release is **0.1.0**.
 
 <p align="center">
-  <img src="images/Dots-Only-Promo-EN.gif" width="480" alt="20-second Dots Only demo showing how to add context from Notes and send it with a question">
+  <img src="images/Dots-Only-Promo-EN.gif" width="480" alt="43-second Dots Only 0.1.1 demo showing how to attach Notes context and ask your Dot to delegate work">
 </p>
 
 ## Why I built it
@@ -67,6 +71,16 @@ When you send your message, the app name and captured text appear below your que
 [Notes]
 메모에 작성된 글 가져오기
 ```
+
+### Ask your Dot to use a subagent (0.1.1)
+
+Subagents are optional. With the control set to **Off**, your message does not include a delegation request.
+
+1. Click **Off** next to the Switch Dot button to open **Use a Subagent**.
+2. Choose **Auto** to let your Dot pick a setup for the task, or choose a model and then a reasoning effort.
+3. Send your question. Dots Only adds the delegation request below it and includes any app context you attached in the same message. The control returns to **Off** once sending is confirmed.
+
+Dots Only does not run subagents itself. Delegation and model availability depend on the connected Dot. **Refresh Models** updates the local list when your Dot can access this Mac.
 
 ## Apps you can add (11)
 
