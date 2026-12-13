@@ -10,6 +10,12 @@
 
 **[Download](https://github.com/charliehotel/dots-only/releases)** · macOS 14+
 
+## 20-second demo
+
+<p align="center">
+  <img src="images/Dots-Only-Promo-EN.gif" width="480" alt="20-second Dots Only demo showing how to add context from Notes and send it with a question">
+</p>
+
 ## Why I built it
 
 ChatGPT Classic is showing a notice that **support ends on January 30, 2027**. The former Codex app became the [new ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app), which brings together Chat, Work, and Codex. Classic users are being directed to the new app, too.

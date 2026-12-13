@@ -10,6 +10,12 @@
 
 **[다운로드](https://github.com/charliehotel/dots-only/releases)** · macOS 14+
 
+## 20초 데모
+
+<p align="center">
+  <img src="images/Dots-Only-Promo-KO.gif" width="480" alt="Dots Only로 메모 앱의 내용을 Dot 질문에 붙여 보내는 20초 데모">
+</p>
+
 ## 왜 만들었나요?
 
 ChatGPT Classic 앱에 **2027년 1월 30일 지원 종료** 안내가 떴습니다. 기존 Codex 앱은 업데이트를 통해 Chat, Work, Codex를 한데 모은 [새 ChatGPT 데스크톱 앱](https://help.openai.com/ko-kr/articles/20001276-moving-to-the-new-chatgpt-desktop-app)으로 바뀌었고, Classic 사용자도 새 앱으로 전환하도록 안내받고 있습니다.
