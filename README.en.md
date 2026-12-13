@@ -12,9 +12,7 @@ Starting in 0.1.1, you can also **ask your Dot to delegate work to subagents**. 
 
 **[Download](https://github.com/charliehotel/dots-only/releases)** · macOS 14+
 
-## 43-second demo: 0.1.1 preview
-
-This video shows the upcoming 0.1.1. The current public release is **0.1.0**.
+## 0.1.1 demo (43 seconds)
 
 <p align="center">
   <img src="images/Dots-Only-Promo-EN.gif" width="480" alt="43-second Dots Only 0.1.1 demo showing how to attach Notes context and ask your Dot to delegate work">

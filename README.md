@@ -12,9 +12,7 @@
 
 **[다운로드](https://github.com/charliehotel/dots-only/releases)** · macOS 14+
 
-## 43초 데모: 0.1.1 미리보기
-
-아래 영상은 아직 배포 전인 0.1.1의 화면입니다. 현재 다운로드할 수 있는 정식 버전은 **0.1.0**입니다.
+## 0.1.1 데모 (43초)
 
 <p align="center">
   <img src="images/Dots-Only-Promo-KO.gif" width="480" alt="메모 내용을 붙이고 서브에이전트에 작업을 맡기는 Dots Only 0.1.1의 43초 데모">
