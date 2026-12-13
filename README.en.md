@@ -51,9 +51,9 @@ Obsidian and Zed capture selected text first, or copy the whole active editor wh
 
 <img src="images/app-context-picker.png" width="330" alt="App context picker showing Notes · Add">
 
-**2. Review the context.** Click the **Notes** chip below the message box to preview the captured text.
+**2. Review the context.** Click the **Notes** chip below the message box to preview the captured text. Hover over the chip to see its source and what was captured.
 
-<img src="images/notes-context-chip.png" width="760" alt="Notes context chip below the message box">
+<img src="images/notes-context-chip.png" width="760" alt="The full Dots Only window with a Notes context chip and its hover tooltip">
 
 When you send your message, the app name and captured text appear below your question, like this:
 

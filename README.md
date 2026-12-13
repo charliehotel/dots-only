@@ -51,9 +51,9 @@ Obsidian과 Zed는 선택한 텍스트를 우선 가져오고, 선택이 없으�
 
 <img src="images/app-context-picker.png" width="330" alt="앱 맥락 메뉴에 Notes · Add가 표시된 화면">
 
-**2. 맥락 확인하기.** 입력창 아래에 생긴 **Notes** 칩을 누르면 가져온 내용을 미리 볼 수 있습니다.
+**2. 맥락 확인하기.** 입력창 아래에 생긴 **Notes** 칩을 누르면 가져온 내용을 미리 볼 수 있습니다. 칩 위에 마우스를 올리면 출처와 가져온 범위가 표시됩니다.
 
-<img src="images/notes-context-chip.png" width="760" alt="메시지 입력창 아래에 Notes 맥락 칩이 붙은 화면">
+<img src="images/notes-context-chip.png" width="760" alt="Dots Only 전체 화면. 왼쪽 아래 Notes 칩과 마우스를 올렸을 때 나오는 맥락 정보">
 
 질문을 보내면 아래처럼 앱 이름과 맥락이 질문 밑에 붙습니다.
 
