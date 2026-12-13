@@ -1,10 +1,14 @@
-[🇰🇷 한국어](README.ko.md) | [🏴󠁧󠁢󠁥󠁮󠁧󠁿 English](README.en.md)
+[🇰🇷 한국어](README.md) | [🏴󠁧󠁢󠁥󠁮󠁧󠁿 English](README.en.md)
+
+<p align="center">
+  <img src="images/Icon.png" width="112" alt="Dots Only icon">
+</p>
 
 # Dots Only
 
-<img src="images/Icon.png" width="112" alt="Dots Only icon">
-
 **A lightweight Mac app for talking to your Dot and sharing context from the app you're using.**
+
+**[Download](https://github.com/charliehotel/dots-only/releases)** · macOS 14+
 
 ## Why I built it
 
