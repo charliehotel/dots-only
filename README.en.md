@@ -45,6 +45,23 @@ If Dots Only can't safely restore the selection in Obsidian, it won't force a wh
 
 Obsidian and Zed capture selected text first, or copy the whole active editor when nothing is selected. If copied text exceeds 12,000 characters, it is not added; attach a file instead.
 
+### Example: Bringing in a note
+
+**1. Pick the app.** Open Apple Notes, then choose **Notes · Add** from the **Add App Context** menu.
+
+<img src="images/app-context-picker.png" width="330" alt="App context picker showing Notes · Add">
+
+**2. Review the context.** Click the **Notes** chip below the message box to preview the captured text.
+
+<img src="images/notes-context-chip.png" width="760" alt="Notes context chip below the message box">
+
+When you send your message, the app name and captured text appear below your question, like this:
+
+```text
+[Notes]
+메모에 작성된 글 가져오기
+```
+
 ## Apps you can add (11)
 
 | Category | Apps |
