@@ -1,0 +1,60 @@
+[🇰🇷 한국어](README.ko.md) | [🏴󠁧󠁢󠁥󠁮󠁧󠁿 English](README.en.md)
+
+# Dots Only
+
+<img src="images/Icon.png" width="112" alt="Dots Only icon">
+
+**A lightweight Mac app for talking to your Dot and sharing context from the app you're using.**
+
+## Why I built it
+
+ChatGPT Classic is showing a notice that **support ends on January 30, 2027**. The former Codex app became the [new ChatGPT desktop app](https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app), which brings together Chat, Work, and Codex. Classic users are being directed to the new app, too.
+
+<img src="images/ChatGPT%20Classic.png" width="640" alt="Notice in ChatGPT Classic: support ends on January 30, 2027">
+
+The feature I used most in Classic was [Work with Apps](https://help.openai.com/en/articles/10119604-work-with-apps-on-macos). Once I'd connected my terminal or text editor, the text I was looking at could go along with my question. I could ask “Why am I getting this error?” without copying the output first.
+
+When I talked to my Dot in the new ChatGPT app, I missed being able to pick an app and attach its context directly. I had to take a screenshot, copy and paste the text, or ask Computer Use to look at the screen. I ran into that extra step often enough that I built Dots Only.
+
+I still use the ChatGPT app when I'm developing with Codex. When I just want to show my Dot a note or some terminal output and ask a quick question, I open Dots Only.
+
+## First launch
+
+The current build is **ad hoc signed**, with no Apple Developer ID signature or notarization. macOS may block the first launch of a downloaded copy on another Mac. If you can't verify where the app came from or whether it was modified, don't open it.
+
+If you've verified the source and integrity of the download, but macOS says it **can't verify the developer**:
+
+1. Try opening `Dots Only.app` once in Finder.
+2. Go to **System Settings → Privacy & Security** and select **Open Anyway** for Dots Only in the Security section.
+3. Check the app's name in the confirmation prompt, then confirm that you want to open it.
+
+This adds an exception for Dots Only. You don't need to remove quarantine attributes or disable Gatekeeper. If macOS says the app is damaged or will harm your Mac, don't override the warning. See [Apple's guide to opening apps safely](https://support.apple.com/en-us/102445).
+
+## How to use it
+
+1. **Connect your Dot.** Open `Dots Only.app` and sign in to ChatGPT. Pick a Dot from the left sidebar, then click **Connect [Dot name]**. To switch Dots later, click the agent face in the bottom-right corner.
+2. **Grant Device Control & Data Access.** Dots Only needs this permission to read context from other apps. Go to **System Settings → Privacy & Security → Device Control & Data Access** and enable **Dots Only**. Depending on your macOS version, look under **Accessibility** instead.
+3. **Add app context.** Open the document or terminal tab you want to use. If you only want to send a specific passage, select it first. Click **Add App Context** in the bottom-left corner of Dots Only and pick the app. Dots Only takes the selected text if there is any, or text from the current editor or recent terminal output otherwise.
+4. **Review and send.** Click an attached app's name to preview its context, or click **×** to remove it. You can attach context from multiple apps. Write your question and press **Enter** or click Send. The context goes below your question in a single code block, labeled by app. Picking an app does not send anything on its own.
+
+If Dots Only can't safely restore the selection in Obsidian, it won't force a whole-note selection. Select the text yourself and check the preview before sending.
+
+Obsidian and Zed capture selected text first, or copy the whole active editor when nothing is selected. If copied text exceeds 12,000 characters, it is not added; attach a file instead.
+
+## Apps you can add (11)
+
+| Category | Apps |
+| --- | --- |
+| Terminals | Terminal, iTerm2 |
+| Writing and documents | TextEdit, Obsidian, Notion, Apple Notes, Microsoft Word |
+| Development | Xcode, Zed, Android Studio, Script Editor |
+
+This list includes only apps whose context capture was tested on macOS. The picker shows only installed apps. What Dots Only can read depends on the app and editor mode: in some apps, it may only get the text that's visible on screen. Check the preview before sending.
+
+I'd like to add more apps. If there's one you'd like to see, or if context capture isn't working as expected, please open a [GitHub issue](https://github.com/charliehotel/dots-only/issues). Include the app name and what screen or text you were trying to capture.
+
+## Requirements
+
+Requires macOS 14 or later. The source code and build script are not included in the distribution.
+
+Dots Only is an unofficial macOS app that works with the Dot in your existing ChatGPT account.

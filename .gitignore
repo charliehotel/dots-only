@@ -1,0 +1,17 @@
+.DS_Store
+*.app/
+/.build/
+/.build.*/
+/.previous-*/
+/.update-backups/
+/.diagnosis/
+/.localtests/
+/.debug.*/
+/.next-*
+/.verified-*
+/.live-probe-dir
+/DotsOnly.v*.swift
+/source/
+/build.sh
+/dist/
+/.vendor/
