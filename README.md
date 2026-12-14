@@ -42,7 +42,15 @@ ChatGPT Classic 앱에 **2027년 1월 30일 지원 종료** 안내가 떴습니�
 
 이 방법은 Dots Only에만 예외를 적용합니다. 격리 속성을 삭제하거나 Gatekeeper를 끌 필요는 없습니다. 앱이 손상되었거나 Mac에 피해를 줄 수 있다는 경고가 뜨면 예외를 적용하지 마세요. [Apple의 앱 안전하게 열기 안내](https://support.apple.com/ko-kr/102445)를 참고하세요.
 
+## 어떤 권한이 필요한가요?
+
+- **웹 Dot과 대화:** Dots Only에 ChatGPT 계정으로 로그인하면 됩니다. ChatGPT 데스크톱 앱을 켤 필요는 없습니다.
+- **열려 있는 앱의 맥락 붙이기:** Dots Only 자체에 macOS의 기기 제어 및 데이터 접근(또는 손쉬운 사용) 권한이 필요합니다. ChatGPT 데스크톱 앱은 필요하지 않습니다.
+- **Dot에게 이 Mac에서 직접 작업시키기:** Mac을 Dot에 연결해 접근을 허용하고, ChatGPT 데스크톱 앱에 로그인한 상태로 앱을 열어 두어야 합니다. Dots Only의 맥락 가져오기 권한과는 별개입니다. [Dot 기기 연결 안내](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#can-my-dot-use-my-own-computer)
+
 ## 사용법
+
+0.1.2부터 빨간 버튼은 창만 닫습니다. Dock 아이콘으로 같은 창을 다시 열고, **⌘Q**로 앱을 종료할 수 있습니다. 상단 **Dots Only → About Dots Only**에서 설치된 버전과 권한 안내를 확인할 수 있습니다. 안내는 macOS 기본 언어가 한국어면 한국어로, 그 외에는 영어로 표시됩니다.
 
 1. **Dot 연결하기.** `Dots Only.app`을 열고 ChatGPT에 로그인합니다. 왼쪽 사이드바에서 사용할 Dot을 고른 다음 **Connect [Dot 이름]**을 누릅니다. 이미 연결된 Dot을 바꾸려면 오른쪽 아래의 에이전트 얼굴 아이콘을 누릅니다.
 2. **기기 제어 및 데이터 접근 허용하기.** 다른 앱의 맥락을 가져오려면 Dots Only에 이 권한이 필요합니다. **시스템 설정 → 개인정보 보호 및 보안 → 기기 제어 및 데이터 접근**에서 **Dots Only**를 허용하세요. macOS 버전에 따라 **손쉬운 사용(Accessibility)** 항목에 표시됩니다.

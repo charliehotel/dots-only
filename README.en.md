@@ -42,7 +42,15 @@ If you've verified the source and integrity of the download, but macOS says it *
 
 This adds an exception for Dots Only. You don't need to remove quarantine attributes or disable Gatekeeper. If macOS says the app is damaged or will harm your Mac, don't override the warning. See [Apple's guide to opening apps safely](https://support.apple.com/en-us/102445).
 
+## Which permissions do I need?
+
+- **Chat with your web Dot:** Sign in to ChatGPT in Dots Only. The ChatGPT desktop app doesn't have to be running.
+- **Attach context from open apps:** Grant Dots Only macOS Device Control & Data Access (or Accessibility) permission. The ChatGPT desktop app isn't needed.
+- **Let your Dot work directly on this Mac:** Connect this Mac to your Dot, allow device access, and keep the signed-in ChatGPT desktop app open. This is separate from the permission Dots Only uses to capture app context. [Dot device access guide](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#can-my-dot-use-my-own-computer)
+
 ## How to use it
+
+Starting in 0.1.2, the red button closes the window without quitting the app. Click the Dock icon to reopen the same window, or press **⌘Q** to quit. To check the installed version and permissions, choose **Dots Only → About Dots Only**. The dialog appears in Korean when Korean is the primary macOS language, and in English otherwise.
 
 1. **Connect your Dot.** Open `Dots Only.app` and sign in to ChatGPT. Pick a Dot from the left sidebar, then click **Connect [Dot name]**. To switch Dots later, click the agent face in the bottom-right corner.
 2. **Grant Device Control & Data Access.** Dots Only needs this permission to read context from other apps. Go to **System Settings → Privacy & Security → Device Control & Data Access** and enable **Dots Only**. Depending on your macOS version, look under **Accessibility** instead.
