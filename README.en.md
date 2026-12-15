@@ -57,6 +57,8 @@ Starting in 0.1.2, the red button closes the window without quitting the app. Cl
 3. **Add app context.** Open the document or terminal tab you want to use. If you only want to send a specific passage, select it first. Click **Add App Context** in the bottom-left corner of Dots Only and pick the app. Dots Only takes the selected text if there is any, or text from the current editor or recent terminal output otherwise.
 4. **Review and send.** Click an attached app's name to preview its context, or click **×** to remove it. You can attach context from multiple apps. Write your question and press **Enter** or click Send. The context goes below your question in a single code block, labeled by app. Picking an app does not send anything on its own.
 
+**Keep context attached (0.1.3).** In **Add App Context**, check **Keep Attached** next to an app, then add it. Its chip stays after you send. Dots Only reads the source again only when you send another message: it attaches updated documents only if they changed, or just the new output from Terminal and iTerm2. Click **×** on the chip to stop sharing.
+
 If Dots Only can't safely restore the selection in Obsidian, it won't force a whole-note selection. Select the text yourself and check the preview before sending.
 
 Obsidian and Zed capture selected text first, or copy the whole active editor when nothing is selected. If copied text exceeds 12,000 characters, it is not added; attach a file instead.
