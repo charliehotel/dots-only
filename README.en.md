@@ -67,6 +67,8 @@ If Dots Only can't safely restore the selection in Obsidian, it won't force a wh
 
 Obsidian and Zed capture selected text first, or copy the whole active editor when nothing is selected. If copied text exceeds 12,000 characters, it is not added; attach a file instead.
 
+**Coming in 0.1.6 (not yet released).** Kept context chips show what will be attached next, such as `3 new lines` or `No changes`. If Dots Only can’t check safely ahead of time, it checks when you send. Text copied from Obsidian or Zed that exceeds 12,000 characters is prepared as a TXT attachment instead of being truncated. The file is uploaded only when you send, and you can remove its chip with **×** before sending.
+
 ### Example: Bringing in a note
 
 **1. Pick the app.** Open Apple Notes, then choose **Notes · Add** from the **Add App Context** menu.
