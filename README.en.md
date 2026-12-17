@@ -55,19 +55,19 @@ The red button closes the window without quitting. Click the Dock icon to reopen
 1. **Connect your Dot.** Open `Dots Only.app` and sign in to ChatGPT. Pick a Dot from the left sidebar, then click **Connect [Dot name]**. To switch Dots later, click the agent face in the bottom-right corner.
 2. **Grant Device Control & Data Access.** Choose **Dots Only → App Context Permissions…** and click **Open System Settings**. Drag the app icon from the guide into **Privacy & Security → Device Control & Data Access** (or **Accessibility**, depending on your macOS version). If dropping is unavailable, use **+** to add the app instead. Turn access on for Dots Only. The guide closes when you grant access.
 3. **Add app context.** Open the document or terminal tab you want to use. If you only want to send a specific passage, select it first. Click **Add App Context** in the bottom-left corner of Dots Only and pick the app. Dots Only takes the selected text if there is any, or text from the current editor or recent terminal output otherwise.
-4. **Review and send.** Click an attached app's name to preview its context, or click **×** to remove it. You can attach context from multiple apps. Write your question and press **Enter** or click Send. The context goes below your question in a single code block, labeled by app. Picking an app does not send anything on its own.
+4. **Review and send.** Click an attached app's name to preview its context, or click **×** to remove it. You can attach context from multiple apps. Write your question and press **Enter** or click Send. Short context goes below your question in a single code block, labeled by app. Long context goes with the same message as a TXT attachment. Picking an app does not send anything on its own.
 
 **Work/Codex remaining quota (0.1.5).** If your account’s dashboard shows both the 5-hour and 7-day limits, you can see both remaining percentages below the conversation. Hover for reset details and the last check time, or click to refresh. Dots Only reads the usage page using your existing ChatGPT sign-in and checks once a minute while a connected Dot window is open. It shows `-/-` if it can’t read the values. **This is not your Dot’s own usage.**
 
 **Search the current Dot conversation (0.1.4).** Press **⌘F** to find text in your messages and your Dot’s replies. **Previous** scrolls up and loads older messages when needed. A count like `3/10` means the third match out of ten in the messages loaded so far. The count updates as earlier messages load. Search doesn’t require app context permission.
 
-**Keep context attached (0.1.3).** In **Add App Context**, check **Keep Attached** next to an app, then add it. Its chip stays after you send. Dots Only reads the source again only when you send another message: it attaches updated documents only if they changed, or just the new output from Terminal and iTerm2. Click **×** on the chip to stop sharing.
+**Keep context attached (0.1.3).** In **Add App Context**, check **Keep Attached** next to an app, then add it. Its chip stays after you send. Dots Only checks the actual attachment again when you send another message: it attaches updated documents only if they changed, or just the new output from Terminal and iTerm2. Click **×** on the chip to stop sharing.
 
 If Dots Only can't safely restore the selection in Obsidian, it won't force a whole-note selection. Select the text yourself and check the preview before sending.
 
-Obsidian and Zed capture selected text first, or copy the whole active editor when nothing is selected. If copied text exceeds 12,000 characters, it is not added; attach a file instead.
+Obsidian and Zed capture selected text first, or copy the whole active editor when nothing is selected.
 
-**Coming in 0.1.6 (not yet released).** Kept context chips show what will be attached next, such as `3 new lines` or `No changes`. If Dots Only can’t check safely ahead of time, it checks when you send. Text copied from Obsidian or Zed that exceeds 12,000 characters is prepared as a TXT attachment instead of being truncated. The file is uploaded only when you send, and you can remove its chip with **×** before sending.
+**Context chip status and TXT attachments (0.1.6).** Kept context chips show what will be attached next, such as `3 new lines` or `Unchanged`. If Dots Only can’t check safely ahead of time, it checks when you send. Text copied from Obsidian or Zed that exceeds 12,000 characters is prepared as a TXT attachment instead of being truncated. The file is uploaded only when you send, and you can remove its chip with **×** before sending.
 
 ### Example: Bringing in a note
 
