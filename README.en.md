@@ -67,6 +67,8 @@ If Dots Only can't safely restore the selection in Obsidian, it won't force a wh
 
 Obsidian and Zed capture selected text first, or copy the whole active editor when nothing is selected.
 
+**New message notifications (0.1.7).** While Dots Only is running, new messages from your Dot appear in macOS Notification Center with a message preview when you are using another app. The Dock badge shows the number of unread messages and clears when you return to the chat. Allow notifications on first launch, or adjust notifications, badges and previews in **System Settings → Notifications → Dots Only**. Notifications are not delivered after you quit the app.
+
 **Context chip status and TXT attachments (0.1.6).** Kept context chips show what will be attached next, such as `3 new lines` or `Unchanged`. If Dots Only can’t check safely ahead of time, it checks when you send. Text copied from Obsidian or Zed that exceeds 12,000 characters is prepared as a TXT attachment instead of being truncated. The file is uploaded only when you send, and you can remove its chip with **×** before sending.
 
 ### Example: Bringing in a note
